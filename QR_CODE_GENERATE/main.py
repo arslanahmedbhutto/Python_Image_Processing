@@ -9,6 +9,8 @@ import cv2
 import numpy as np
 from pyzbar.pyzbar import decode
 
+import utils.transport
+import utils.session
 #img = cv2.imread('image1.png')
 
 cap = cv2.VideoCapture(0)
